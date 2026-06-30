@@ -1,3 +1,4 @@
+# Python / environment
 venv/
 .venv/
 __pycache__/
@@ -7,14 +8,40 @@ __pycache__/
 .DS_Store
 .env
 
+# Streamlit secrets only
+.streamlit/secrets.toml
+
+# Uploaded/demo videos
 inputs/uploaded/*
 !inputs/uploaded/.gitkeep
+train/*.mp4
+train/*.avi
+train/*.mov
+train/*.mkv
 
-outputs/baseline_frames/*
-!outputs/baseline_frames/.gitkeep
-outputs/stressed_frames/*
-!outputs/stressed_frames/.gitkeep
-outputs/failures/*
-!outputs/failures/.gitkeep
-outputs/reports/*
-!outputs/reports/.gitkeep
+# Generated FailScope outputs
+outputs/*
+!outputs/.gitkeep
+
+# YOLO training outputs
+runs/
+
+# Augmentation generated working folders
+augmentation_lab/
+
+# Dataset source videos
+datasets/medium_source_videos/
+datasets/*/labels.cache
+datasets/*/labels/*.cache
+
+# Large model duplicates / auto-downloaded YOLO base models
+yolov8n.pt
+yolov8s.pt
+yolov8m.pt
+yolov8l.pt
+yolov8x.pt
+
+# Temporary ZIP/report exports
+*.zip
+*_validation.txt
+failscope_*_validation.txt
