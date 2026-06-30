@@ -1,0 +1,6 @@
+model_profile,frame_number,condition,stress_type,stress_level,class_id,class_name,confidence,x1,y1,x2,y2
+Weak Model,135,stressed,camera_shake,2,0,person,0.1553,239.12,433.42,416.05,846.59
+Weak Model,150,stressed,blur,1,0,person,0.1507,259.58,428.53,412.94,848.72
+Weak Model,150,stressed,low_light,1,0,person,0.1584,261.59,429.8,413.64,848.79
+Weak Model,150,stressed,occlusion,1,0,person,0.1525,258.94,429.52,413.13,848.64
+Weak Model,150,stressed,camera_shake,1,0,person,0.1543,271.74,433.44,419.45,848.19

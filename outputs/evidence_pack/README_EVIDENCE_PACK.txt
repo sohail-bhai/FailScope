@@ -1,0 +1,1 @@
+FailScope Evidence Pack\nOpen evidence_report.html to view the failure proof report.\nImages are stored in side_by_side_images/.\n

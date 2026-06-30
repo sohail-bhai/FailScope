@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>FailScope CV Final Demo</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #08111f;
+  color: #e5e7eb;
+}
+.hero {
+  padding: 34px 42px;
+  background: radial-gradient(circle at top left, rgba(59,130,246,.36), transparent 34%), linear-gradient(135deg,#020617,#111827);
+  border-bottom: 1px solid #334155;
+}
+.hero h1 { margin: 0; font-size: 34px; }
+.hero p { color: #cbd5e1; max-width: 980px; line-height: 1.55; }
+.wrap { padding: 28px 42px 48px; }
+.cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin: 20px 0 28px; }
+.card { background: linear-gradient(135deg,#0f172a,#1e293b); border: 1px solid #334155; border-radius: 18px; padding: 18px; }
+.label { color: #93c5fd; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+.value { font-size: 24px; font-weight: 800; margin-top: 9px; color: #fff; }
+.sub { color: #94a3b8; margin-top: 6px; font-size: 13px; }
+h2 { margin-top: 34px; color: #f8fafc; }
+.tbl { border-collapse: collapse; width: 100%; background: #0f172a; font-size: 13px; border: 1px solid #334155; }
+.tbl th { background: #2563eb; color: white; padding: 10px; text-align: left; }
+.tbl td { border-top: 1px solid #334155; padding: 9px; color: #e5e7eb; }
+.verdict { padding: 18px 20px; border-radius: 18px; background: rgba(34,197,94,.12); border: 1px solid rgba(34,197,94,.3); }
+</style>
+</head>
+<body>
+<div class="hero">
+  <h1>FailScope CV Final Demo Report</h1>
+  <p>One-click pipeline output: model benchmark, presentation summary, failure evidence pack, and final deployment verdict.</p>
+</div>
+<div class="wrap">
+  <div class="cards">
+    <div class="card"><div class="label">Best Model</div><div class="value">Strong Model</div><div class="sub">97.68/100</div></div>
+    <div class="card"><div class="label">Weakest Model</div><div class="value">Weak Model</div><div class="sub">0.00/100</div></div>
+    <div class="card"><div class="label">Models Tested</div><div class="value">3</div><div class="sub">same video</div></div>
+    <div class="card"><div class="label">Failures</div><div class="value">19</div><div class="sub">detected evidence rows</div></div>
+    <div class="card"><div class="label">Images</div><div class="value">0</div><div class="sub">side-by-side proof</div></div>
+  </div>
+
+  <div class="verdict"><b>Deployment decision:</b> Best model is production-ready under the tested stress settings.</div>
+
+  <h2>Model Ranking</h2>
+  <table border="1" class="dataframe tbl">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model_profile</th>
+      <th>model_path</th>
+      <th>video_name</th>
+      <th>final_score</th>
+      <th>label</th>
+      <th>baseline_quality_score</th>
+      <th>baseline_coverage_rate</th>
+      <th>baseline_detections</th>
+      <th>expected_total_objects</th>
+      <th>average_baseline_confidence</th>
+      <th>average_robustness_score</th>
+      <th>average_survival_rate</th>
+      <th>average_failure_rate</th>
+      <th>weakest_stress</th>
+      <th>strongest_stress</th>
+      <th>stress_cases_tested</th>
+      <th>failure_evidence_images</th>
+      <th>sampled_frames</th>
+      <th>frame_count</th>
+      <th>fps</th>
+      <th>width</th>
+      <th>height</th>
+      <th>deployment_decision</th>
+      <th>risk_level</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Strong Model</td>
+      <td>yolov8s.pt</td>
+      <td>WhatsApp Video 2026-06-24 at 20.42.05.mp4</td>
+      <td>97.68</td>
+      <td>Strong</td>
+      <td>97.37</td>
+      <td>100.0</td>
+      <td>10</td>
+      <td>10.0</td>
+      <td>0.9124</td>
+      <td>98.32</td>
+      <td>98.75</td>
+      <td>1.25</td>
+      <td>occlusion L2</td>
+      <td>blur L1</td>
+      <td>8</td>
+      <td>1</td>
+      <td>10</td>
+      <td>407</td>
+      <td>30.0</td>
+      <td>478</td>
+      <td>850</td>
+      <td>Production-ready</td>
+      <td>Low</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>models/medium/medium_model.pt</td>
+      <td>WhatsApp Video 2026-06-24 at 20.42.05.mp4</td>
+      <td>73.48</td>
+      <td>Acceptable</td>
+      <td>86.49</td>
+      <td>90.0</td>
+      <td>9</td>
+      <td>10.0</td>
+      <td>0.7828</td>
+      <td>65.40</td>
+      <td>61.11</td>
+      <td>38.89</td>
+      <td>low_light L2</td>
+      <td>blur L1</td>
+      <td>8</td>
+      <td>18</td>
+      <td>10</td>
+      <td>407</td>
+      <td>30.0</td>
+      <td>478</td>
+      <td>850</td>
+      <td>Acceptable with improvements</td>
+      <td>Medium</td>
+    </tr>
+    <tr>
+      <td>Weak Model</td>
+      <td>models/weak/weak_model.pt</td>
+      <td>WhatsApp Video 2026-06-24 at 20.42.05.mp4</td>
+      <td>0.00</td>
+      <td>No stress comparison</td>
+      <td>0.00</td>
+      <td>0.0</td>
+      <td>0</td>
+      <td>10.0</td>
+      <td>0.0000</td>
+      <td>0.00</td>
+      <td>0.00</td>
+      <td>0.00</td>
+      <td>N/A</td>
+      <td>N/A</td>
+      <td>0</td>
+      <td>0</td>
+      <td>10</td>
+      <td>407</td>
+      <td>30.0</td>
+      <td>478</td>
+      <td>850</td>
+      <td>Not deployment-ready</td>
+      <td>Critical</td>
+    </tr>
+  </tbody>
+</table>
+
+  <h2>Weakest Stress Per Model</h2>
+  <table border="1" class="dataframe tbl">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model_profile</th>
+      <th>stress_type</th>
+      <th>stress_level</th>
+      <th>baseline_objects</th>
+      <th>survived_objects</th>
+      <th>failed_objects</th>
+      <th>survival_rate</th>
+      <th>failure_rate</th>
+      <th>average_baseline_confidence</th>
+      <th>average_stressed_confidence</th>
+      <th>average_confidence_drop</th>
+      <th>localization_quality</th>
+      <th>confidence_retention</th>
+      <th>robustness_score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Medium Model</td>
+      <td>low_light</td>
+      <td>2</td>
+      <td>9</td>
+      <td>0</td>
+      <td>9</td>
+      <td>0.0</td>
+      <td>100.0</td>
+      <td>0.7828</td>
+      <td>0.2944</td>
+      <td>0.4816</td>
+      <td>18.55</td>
+      <td>17.75</td>
+      <td>6.29</td>
+    </tr>
+    <tr>
+      <td>Strong Model</td>
+      <td>occlusion</td>
+      <td>2</td>
+      <td>10</td>
+      <td>9</td>
+      <td>1</td>
+      <td>90.0</td>
+      <td>10.0</td>
+      <td>0.9124</td>
+      <td>0.8700</td>
+      <td>0.0424</td>
+      <td>76.12</td>
+      <td>95.04</td>
+      <td>89.87</td>
+    </tr>
+  </tbody>
+</table>
+
+  <h2>Recommendations</h2>
+  <table border="1" class="dataframe tbl">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model_profile</th>
+      <th>priority</th>
+      <th>stress_type</th>
+      <th>finding</th>
+      <th>recommendation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Strong Model</td>
+      <td>Low</td>
+      <td>overall</td>
+      <td>The model stayed reasonably stable across the selected tests.</td>
+      <td>For stronger proof, test harder stress levels, more videos, and set expected objects per frame so weak models are penalized properly.</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>Medium</td>
+      <td>low_light</td>
+      <td>Average robustness under low_light is 44.83/100.</td>
+      <td>Collect dark-room and night-time examples, improve lighting, tune exposure, or use cameras with better low-light performance.</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>Medium</td>
+      <td>noise</td>
+      <td>Average robustness under noise is 54.71/100.</td>
+      <td>Collect noisy/low-light camera samples and add sensor-noise augmentation during training.</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>Low</td>
+      <td>occlusion</td>
+      <td>Average robustness under occlusion is 70.44/100.</td>
+      <td>Collect partially blocked object examples, add occlusion augmentation, and consider multiple camera angles.</td>
+    </tr>
+    <tr>
+      <td>Weak Model</td>
+      <td>High</td>
+      <td>baseline</td>
+      <td>Baseline coverage is only 0.00%. The model is missing objects even before stress is applied.</td>
+      <td>Improve the detector first: use a better model/custom training, collect more clean examples, check target class selection, and verify camera angle.</td>
+    </tr>
+    <tr>
+      <td>Weak Model</td>
+      <td>High</td>
+      <td>baseline_confidence</td>
+      <td>Average baseline confidence is low (0.00).</td>
+      <td>The model may not fit this video/class well. Try a stronger/custom model, lower camera distance, or improve image quality.</td>
+    </tr>
+    <tr>
+      <td>Weak Model</td>
+      <td>High</td>
+      <td>stress_testing</td>
+      <td>No stress comparison rows were available.</td>
+      <td>Check that baseline detections exist, select the correct target class, and use at least one stress condition.</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</body>
+</html>

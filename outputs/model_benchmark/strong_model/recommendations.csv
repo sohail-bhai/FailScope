@@ -1,0 +1,2 @@
+model_profile,priority,stress_type,finding,recommendation
+Strong Model,Low,overall,The model stayed reasonably stable across the selected tests.,"For stronger proof, test harder stress levels, more videos, and set expected objects per frame so weak models are penalized properly."

@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-06-29 19:50:46",
+  "video_name": "WhatsApp Video 2026-06-24 at 20.42.05.mp4",
+  "pipeline": [
+    "Model Benchmark",
+    "Presentation Summary",
+    "Failure Evidence Pack",
+    "Final Demo Package"
+  ],
+  "settings": {
+    "detection_confidence": 0.15,
+    "survival_confidence": 0.4,
+    "iou_threshold": 0.5,
+    "expected_objects_per_frame": 1.0,
+    "frame_step": 20,
+    "max_frames": 10,
+    "clear_outputs": true,
+    "demo_mode": "Fast Judge Demo",
+    "selected_profiles": [
+      "Strong Model",
+      "Medium Model",
+      "Weak Model"
+    ],
+    "selected_stresses": [
+      "blur",
+      "low_light",
+      "occlusion",
+      "noise"
+    ],
+    "stress_levels": [
+      1,
+      2
+    ],
+    "target_classes": "person"
+  },
+  "verdict": {
+    "best_model": "Strong Model",
+    "best_score": 97.68,
+    "weakest_model": "Weak Model",
+    "weakest_score": 0.0,
+    "models_tested": 3,
+    "verdict": "Best model is production-ready under the tested stress settings."
+  },
+  "weakest_stress_per_model": [
+    {
+      "model_profile": "Medium Model",
+      "stress_type": "low_light",
+      "stress_level": 2,
+      "baseline_objects": 9,
+      "survived_objects": 0,
+      "failed_objects": 9,
+      "survival_rate": 0.0,
+      "failure_rate": 100.0,
+      "average_baseline_confidence": 0.7828,
+      "average_stressed_confidence": 0.2944,
+      "average_confidence_drop": 0.4816,
+      "localization_quality": 18.55,
+      "confidence_retention": 17.75,
+      "robustness_score": 6.29
+    },
+    {
+      "model_profile": "Strong Model",
+      "stress_type": "occlusion",
+      "stress_level": 2,
+      "baseline_objects": 10,
+      "survived_objects": 9,
+      "failed_objects": 1,
+      "survival_rate": 90.0,
+      "failure_rate": 10.0,
+      "average_baseline_confidence": 0.9124,
+      "average_stressed_confidence": 0.87,
+      "average_confidence_drop": 0.0424,
+      "localization_quality": 76.12,
+      "confidence_retention": 95.04,
+      "robustness_score": 89.87
+    }
+  ],
+  "outputs": {
+    "final_demo_dir": "outputs\\final_demo",
+    "benchmark_dir": "outputs\\model_benchmark",
+    "demo_report_dir": "outputs\\demo_report",
+    "evidence_dir": "outputs\\evidence_pack"
+  }
+}

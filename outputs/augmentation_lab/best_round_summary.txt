@@ -1,0 +1,13 @@
+FailScope CV - Augmentation Lab Best Round Summary
+===================================================
+Decision: STOP - keep best round
+Stop reason: training improved but validation got worse; train/validation gap exceeded 0.18; robustness score started falling after extra augmentation
+Best round: 3
+Best combined score: 74.059
+
+Dataset version: augmented_round_3
+Train mAP: 0.8372
+Validation mAP: 0.7363
+Generalization gap: 0.1009
+Robustness score: 75.06
+Overfit risk score: 25.478

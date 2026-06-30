@@ -1,0 +1,16 @@
+model_profile,frame_number,condition,stress_type,stress_level,class_id,class_name,confidence,x1,y1,x2,y2
+Medium Model,15,baseline,none,0,0,person,0.9801,0.0,229.13,236.61,850.0
+Medium Model,30,baseline,none,0,0,person,0.9857,48.09,191.14,386.85,850.0
+Medium Model,45,baseline,none,0,0,person,0.9332,229.33,190.01,478.0,850.0
+Medium Model,75,baseline,none,0,0,person,0.7089,324.62,233.86,477.18,850.0
+Medium Model,90,baseline,none,0,0,person,0.9577,151.25,333.35,453.82,850.0
+Medium Model,105,baseline,none,0,0,person,0.9596,136.13,303.73,405.91,848.56
+Medium Model,120,baseline,none,0,0,person,0.8106,212.99,354.53,370.32,850.0
+Medium Model,135,baseline,none,0,0,person,0.9163,209.69,425.17,382.24,847.22
+Medium Model,150,baseline,none,0,0,person,0.9098,258.44,429.33,419.55,850.0
+Medium Model,165,baseline,none,0,0,person,0.8814,277.44,447.54,427.0,845.66
+Medium Model,180,baseline,none,0,0,person,0.2116,259.12,477.97,373.7,850.0
+Medium Model,195,baseline,none,0,0,person,0.6906,239.59,476.22,359.66,844.28
+Medium Model,210,baseline,none,0,0,person,0.9681,141.87,472.59,297.6,847.03
+Medium Model,225,baseline,none,0,0,person,0.7485,57.97,477.49,207.38,845.15
+Medium Model,300,baseline,none,0,0,person,0.63,48.98,485.33,194.11,850.0

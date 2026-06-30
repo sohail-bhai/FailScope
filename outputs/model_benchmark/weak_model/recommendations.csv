@@ -1,0 +1,4 @@
+model_profile,priority,stress_type,finding,recommendation
+Weak Model,High,baseline,Baseline coverage is only 0.00%. The model is missing objects even before stress is applied.,"Improve the detector first: use a better model/custom training, collect more clean examples, check target class selection, and verify camera angle."
+Weak Model,High,baseline_confidence,Average baseline confidence is low (0.00).,"The model may not fit this video/class well. Try a stronger/custom model, lower camera distance, or improve image quality."
+Weak Model,High,stress_testing,No stress comparison rows were available.,"Check that baseline detections exist, select the correct target class, and use at least one stress condition."

@@ -1,0 +1,6 @@
+round,dataset_version,added_augmented_images,train_map,val_map,train_loss,val_loss,robustness_score,generalization_gap,combined_score,overfit_score,best_round_so_far
+0,original,0,0.5782,0.5365,1.426,1.2829,56.05,0.0417,54.37,10.008,0
+1,augmented_round_1,120,0.6787,0.6256,1.1203,1.0315,64.41,0.0531,63.115,12.744,1
+2,augmented_round_2,240,0.7657,0.6959,0.917,0.9231,70.47,0.0698,69.854,16.825,2
+3,augmented_round_3,360,0.8372,0.7363,0.7579,0.8631,75.06,0.1009,74.059,25.478,3
+4,augmented_round_4,480,0.8948,0.7005,0.6243,0.9316,71.9,0.1943,70.605,50.32,3

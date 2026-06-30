@@ -1,0 +1,9 @@
+model_profile,stress_type,stress_level,baseline_objects,survived_objects,failed_objects,survival_rate,failure_rate,average_baseline_confidence,average_stressed_confidence,average_confidence_drop,localization_quality,confidence_retention,robustness_score
+Medium Model,blur,1,15,14,1,93.33,6.67,0.8195,0.8182,0.0013,97.96,98.6,95.11
+Medium Model,blur,2,15,12,3,80.0,20.0,0.8195,0.7427,0.0768,90.45,89.51,83.42
+Medium Model,camera_shake,1,15,14,1,93.33,6.67,0.8195,0.8351,-0.0157,86.64,98.29,93.9
+Medium Model,camera_shake,2,15,13,2,86.67,13.33,0.8195,0.7994,0.0201,69.96,92.08,86.35
+Medium Model,low_light,1,15,13,2,86.67,13.33,0.8195,0.7686,0.0508,96.62,92.49,89.12
+Medium Model,low_light,2,15,0,15,0.0,100.0,0.8195,0.2152,0.6406,21.17,15.8,6.07
+Medium Model,occlusion,1,15,13,2,86.67,13.33,0.8195,0.6918,0.1276,93.66,84.05,86.71
+Medium Model,occlusion,2,15,7,8,46.67,53.33,0.8195,0.5672,0.2523,70.0,68.08,54.35

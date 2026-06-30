@@ -1,0 +1,10 @@
+{
+  "should_stop": true,
+  "best_round": 3,
+  "best_index": 3,
+  "best_combined_score": 74.059,
+  "latest_round": 4,
+  "latest_combined_score": 70.605,
+  "stop_reason": "training improved but validation got worse; train/validation gap exceeded 0.18; robustness score started falling after extra augmentation",
+  "decision": "STOP - keep best round"
+}

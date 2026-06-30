@@ -1,0 +1,17 @@
+model_profile,stress_type,stress_level,baseline_objects,survived_objects,failed_objects,survival_rate,failure_rate,average_baseline_confidence,average_stressed_confidence,average_confidence_drop,localization_quality,confidence_retention,robustness_score
+Strong Model,blur,1,10,10,0,100.0,0.0,0.9124,0.9159,-0.0035,99.5,99.91,99.93
+Strong Model,blur,2,10,10,0,100.0,0.0,0.9124,0.909,0.0035,98.65,98.84,99.58
+Strong Model,low_light,1,10,10,0,100.0,0.0,0.9124,0.9142,-0.0018,99.38,99.85,99.9
+Strong Model,low_light,2,10,10,0,100.0,0.0,0.9124,0.9022,0.0102,98.68,98.52,99.5
+Strong Model,noise,1,10,10,0,100.0,0.0,0.9124,0.9097,0.0027,98.66,99.47,99.73
+Strong Model,noise,2,10,10,0,100.0,0.0,0.9124,0.8712,0.0412,95.18,95.28,98.34
+Strong Model,occlusion,1,10,10,0,100.0,0.0,0.9124,0.9112,0.0012,98.93,99.39,99.74
+Strong Model,occlusion,2,10,9,1,90.0,10.0,0.9124,0.87,0.0424,76.12,95.04,89.87
+Medium Model,blur,1,9,8,1,88.89,11.11,0.7828,0.7925,-0.0096,98.42,99.61,92.52
+Medium Model,blur,2,9,8,1,88.89,11.11,0.7828,0.7573,0.0255,91.6,95.26,90.75
+Medium Model,low_light,1,9,7,2,77.78,22.22,0.7828,0.7334,0.0494,98.29,91.9,83.36
+Medium Model,low_light,2,9,0,9,0.0,100.0,0.7828,0.2944,0.4816,18.55,17.75,6.29
+Medium Model,noise,1,9,7,2,77.78,22.22,0.7828,0.7432,0.0396,96.82,93.66,83.65
+Medium Model,noise,2,9,2,7,22.22,77.78,0.7828,0.4116,0.5063,51.96,24.5,25.76
+Medium Model,occlusion,1,9,7,2,77.78,22.22,0.7828,0.6644,0.1184,93.38,84.33,80.98
+Medium Model,occlusion,2,9,5,4,55.56,44.44,0.7828,0.5597,0.2231,61.4,70.57,59.89

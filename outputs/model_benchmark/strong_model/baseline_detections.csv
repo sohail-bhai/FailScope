@@ -1,0 +1,22 @@
+model_profile,frame_number,condition,stress_type,stress_level,class_id,class_name,confidence,x1,y1,x2,y2
+Strong Model,15,baseline,none,0,0,person,0.9421,0.97,225.8,236.6,847.54
+Strong Model,30,baseline,none,0,0,person,0.896,49.07,186.58,388.91,848.67
+Strong Model,45,baseline,none,0,0,person,0.902,236.92,184.28,477.97,850.0
+Strong Model,60,baseline,none,0,0,person,0.858,371.1,214.36,478.0,847.62
+Strong Model,75,baseline,none,0,0,person,0.9147,323.38,228.33,477.78,847.2
+Strong Model,90,baseline,none,0,0,person,0.9221,153.29,335.97,455.31,849.07
+Strong Model,105,baseline,none,0,0,person,0.9333,136.66,297.27,413.59,848.93
+Strong Model,120,baseline,none,0,0,person,0.8954,212.09,353.54,376.92,849.53
+Strong Model,135,baseline,none,0,0,person,0.9265,204.01,426.16,390.76,849.2
+Strong Model,150,baseline,none,0,0,person,0.9457,253.35,431.7,414.21,849.04
+Strong Model,165,baseline,none,0,0,person,0.935,288.03,446.84,432.53,849.06
+Strong Model,180,baseline,none,0,0,person,0.9399,266.95,481.25,393.39,849.11
+Strong Model,195,baseline,none,0,0,person,0.9261,254.11,477.87,359.84,849.86
+Strong Model,210,baseline,none,0,0,person,0.9359,146.39,469.9,304.75,849.75
+Strong Model,225,baseline,none,0,0,person,0.8961,44.63,476.77,205.56,719.33
+Strong Model,240,baseline,none,0,0,person,0.9101,0.4,486.11,115.04,704.41
+Strong Model,270,baseline,none,0,0,person,0.4582,0.21,547.59,29.39,682.12
+Strong Model,270,baseline,none,0,0,person,0.1591,0.0,689.51,179.91,825.97
+Strong Model,285,baseline,none,0,0,person,0.8741,0.14,492.42,68.67,705.52
+Strong Model,300,baseline,none,0,0,person,0.8813,44.62,491.66,178.18,711.24
+Strong Model,300,baseline,none,0,0,person,0.1831,0.0,690.09,178.84,826.22

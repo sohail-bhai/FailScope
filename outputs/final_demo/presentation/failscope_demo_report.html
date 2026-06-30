@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>FailScope CV Demo Report</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+    background: #f6f8fb;
+    color: #172033;
+}
+h1 {
+    color: #0f172a;
+    margin-bottom: 4px;
+}
+h2 {
+    margin-top: 32px;
+    color: #1e293b;
+}
+.subtitle {
+    color: #64748b;
+    margin-bottom: 28px;
+}
+.cards {
+    display: flex;
+    gap: 16px;
+    margin: 24px 0;
+}
+.card {
+    background: white;
+    border-radius: 14px;
+    padding: 18px;
+    flex: 1;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e2e8f0;
+}
+.card-title {
+    color: #64748b;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+.card-value {
+    color: #0f172a;
+    font-size: 26px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+.card-sub {
+    color: #475569;
+    margin-top: 6px;
+}
+.report-table {
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+    font-size: 13px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+.report-table th {
+    background: #0f172a;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+.report-table td {
+    padding: 9px;
+    border-bottom: 1px solid #e2e8f0;
+}
+.report-table tr:nth-child(even) {
+    background: #f8fafc;
+}
+.footer {
+    margin-top: 40px;
+    color: #64748b;
+    font-size: 12px;
+}
+</style>
+</head>
+<body>
+<h1>FailScope CV Demo Report</h1>
+<div class="subtitle">Generated: 2026-06-29 19:50:45</div>
+
+        
+        <div class="cards">
+            <div class="card">
+                <div class="card-title">Best Model</div>
+                <div class="card-value">Strong Model</div>
+                <div class="card-sub">97.68/100</div>
+            </div>
+            <div class="card">
+                <div class="card-title">Weakest Model</div>
+                <div class="card-value">Weak Model</div>
+                <div class="card-sub">0.00/100</div>
+            </div>
+            <div class="card">
+                <div class="card-title">Models Tested</div>
+                <div class="card-value">3</div>
+                <div class="card-sub">same video, same stress settings</div>
+            </div>
+        </div>
+        
+
+        <h2>Executive Summary</h2>
+        <p>
+            FailScope compares model reliability under real-world visual stress conditions.
+            In this benchmark, <b>Strong Model</b>
+            performed best with a score of <b>97.68/100</b>,
+            while <b>Weak Model</b>
+            showed the highest deployment risk.
+        </p>
+
+        <h2>Model Ranking</h2>
+        <table border="1" class="dataframe report-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>rank</th>
+      <th>model_profile</th>
+      <th>model_path</th>
+      <th>video_name</th>
+      <th>final_score</th>
+      <th>label</th>
+      <th>baseline_quality_score</th>
+      <th>baseline_coverage_rate</th>
+      <th>baseline_detections</th>
+      <th>expected_total_objects</th>
+      <th>average_baseline_confidence</th>
+      <th>average_robustness_score</th>
+      <th>average_survival_rate</th>
+      <th>average_failure_rate</th>
+      <th>weakest_stress</th>
+      <th>strongest_stress</th>
+      <th>stress_cases_tested</th>
+      <th>failure_evidence_images</th>
+      <th>sampled_frames</th>
+      <th>frame_count</th>
+      <th>fps</th>
+      <th>width</th>
+      <th>height</th>
+      <th>deployment_decision</th>
+      <th>risk_level</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Strong Model</td>
+      <td>yolov8s.pt</td>
+      <td>WhatsApp Video 2026-06-24 at 20.42.05.mp4</td>
+      <td>97.68</td>
+      <td>Strong</td>
+      <td>97.37</td>
+      <td>100.0</td>
+      <td>10</td>
+      <td>10.0</td>
+      <td>0.9124</td>
+      <td>98.32</td>
+      <td>98.75</td>
+      <td>1.25</td>
+      <td>occlusion L2</td>
+      <td>blur L1</td>
+      <td>8</td>
+      <td>1</td>
+      <td>10</td>
+      <td>407</td>
+      <td>30.0</td>
+      <td>478</td>
+      <td>850</td>
+      <td>Production-ready</td>
+      <td>Low</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Medium Model</td>
+      <td>models/medium/medium_model.pt</td>
+      <td>WhatsApp Video 2026-06-24 at 20.42.05.mp4</td>
+      <td>73.48</td>
+      <td>Acceptable</td>
+      <td>86.49</td>
+      <td>90.0</td>
+      <td>9</td>
+      <td>10.0</td>
+      <td>0.7828</td>
+      <td>65.40</td>
+      <td>61.11</td>
+      <td>38.89</td>
+      <td>low_light L2</td>
+      <td>blur L1</td>
+      <td>8</td>
+      <td>18</td>
+      <td>10</td>
+      <td>407</td>
+      <td>30.0</td>
+      <td>478</td>
+      <td>850</td>
+      <td>Acceptable with improvements</td>
+      <td>Medium</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Weak Model</td>
+      <td>models/weak/weak_model.pt</td>
+      <td>WhatsApp Video 2026-06-24 at 20.42.05.mp4</td>
+      <td>0.00</td>
+      <td>No stress comparison</td>
+      <td>0.00</td>
+      <td>0.0</td>
+      <td>0</td>
+      <td>10.0</td>
+      <td>0.0000</td>
+      <td>0.00</td>
+      <td>0.00</td>
+      <td>0.00</td>
+      <td>N/A</td>
+      <td>N/A</td>
+      <td>0</td>
+      <td>0</td>
+      <td>10</td>
+      <td>407</td>
+      <td>30.0</td>
+      <td>478</td>
+      <td>850</td>
+      <td>Not deployment-ready</td>
+      <td>Critical</td>
+    </tr>
+  </tbody>
+</table>
+
+        <h2>Stress Summary</h2>
+        <table border="1" class="dataframe report-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model_profile</th>
+      <th>stress_type</th>
+      <th>stress_level</th>
+      <th>baseline_objects</th>
+      <th>survived_objects</th>
+      <th>failed_objects</th>
+      <th>survival_rate</th>
+      <th>failure_rate</th>
+      <th>average_baseline_confidence</th>
+      <th>average_stressed_confidence</th>
+      <th>average_confidence_drop</th>
+      <th>localization_quality</th>
+      <th>confidence_retention</th>
+      <th>robustness_score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Strong Model</td>
+      <td>blur</td>
+      <td>1</td>
+      <td>10</td>
+      <td>10</td>
+      <td>0</td>
+      <td>100.00</td>
+      <td>0.00</td>
+      <td>0.9124</td>
+      <td>0.9159</td>
+      <td>-0.0035</td>
+      <td>99.50</td>
+      <td>99.91</td>
+      <td>99.93</td>
+    </tr>
+    <tr>
+      <td>Strong Model</td>
+      <td>blur</td>
+      <td>2</td>
+      <td>10</td>
+      <td>10</td>
+      <td>0</td>
+      <td>100.00</td>
+      <td>0.00</td>
+      <td>0.9124</td>
+      <td>0.9090</td>
+      <td>0.0035</td>
+      <td>98.65</td>
+      <td>98.84</td>
+      <td>99.58</td>
+    </tr>
+    <tr>
+      <td>Strong Model</td>
+      <td>low_light</td>
+      <td>1</td>
+      <td>10</td>
+      <td>10</td>
+      <td>0</td>
+      <td>100.00</td>
+      <td>0.00</td>
+      <td>0.9124</td>
+      <td>0.9142</td>
+      <td>-0.0018</td>
+      <td>99.38</td>
+      <td>99.85</td>
+      <td>99.90</td>
+    </tr>
+    <tr>
+      <td>Strong Model</td>
+      <td>low_light</td>
+      <td>2</td>
+      <td>10</td>
+      <td>10</td>
+      <td>0</td>
+      <td>100.00</td>
+      <td>0.00</td>
+      <td>0.9124</td>
+      <td>0.9022</td>
+      <td>0.0102</td>
+      <td>98.68</td>
+      <td>98.52</td>
+      <td>99.50</td>
+    </tr>
+    <tr>
+      <td>Strong Model</td>
+      <td>noise</td>
+      <td>1</td>
+      <td>10</td>
+      <td>10</td>
+      <td>0</td>
+      <td>100.00</td>
+      <td>0.00</td>
+      <td>0.9124</td>
+      <td>0.9097</td>
+      <td>0.0027</td>
+      <td>98.66</td>
+      <td>99.47</td>
+      <td>99.73</td>
+    </tr>
+    <tr>
+      <td>Strong Model</td>
+      <td>noise</td>
+      <td>2</td>
+      <td>10</td>
+      <td>10</td>
+      <td>0</td>
+      <td>100.00</td>
+      <td>0.00</td>
+      <td>0.9124</td>
+      <td>0.8712</td>
+      <td>0.0412</td>
+      <td>95.18</td>
+      <td>95.28</td>
+      <td>98.34</td>
+    </tr>
+    <tr>
+      <td>Strong Model</td>
+      <td>occlusion</td>
+      <td>1</td>
+      <td>10</td>
+      <td>10</td>
+      <td>0</td>
+      <td>100.00</td>
+      <td>0.00</td>
+      <td>0.9124</td>
+      <td>0.9112</td>
+      <td>0.0012</td>
+      <td>98.93</td>
+      <td>99.39</td>
+      <td>99.74</td>
+    </tr>
+    <tr>
+      <td>Strong Model</td>
+      <td>occlusion</td>
+      <td>2</td>
+      <td>10</td>
+      <td>9</td>
+      <td>1</td>
+      <td>90.00</td>
+      <td>10.00</td>
+      <td>0.9124</td>
+      <td>0.8700</td>
+      <td>0.0424</td>
+      <td>76.12</td>
+      <td>95.04</td>
+      <td>89.87</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>blur</td>
+      <td>1</td>
+      <td>9</td>
+      <td>8</td>
+      <td>1</td>
+      <td>88.89</td>
+      <td>11.11</td>
+      <td>0.7828</td>
+      <td>0.7925</td>
+      <td>-0.0096</td>
+      <td>98.42</td>
+      <td>99.61</td>
+      <td>92.52</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>blur</td>
+      <td>2</td>
+      <td>9</td>
+      <td>8</td>
+      <td>1</td>
+      <td>88.89</td>
+      <td>11.11</td>
+      <td>0.7828</td>
+      <td>0.7573</td>
+      <td>0.0255</td>
+      <td>91.60</td>
+      <td>95.26</td>
+      <td>90.75</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>low_light</td>
+      <td>1</td>
+      <td>9</td>
+      <td>7</td>
+      <td>2</td>
+      <td>77.78</td>
+      <td>22.22</td>
+      <td>0.7828</td>
+      <td>0.7334</td>
+      <td>0.0494</td>
+      <td>98.29</td>
+      <td>91.90</td>
+      <td>83.36</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>low_light</td>
+      <td>2</td>
+      <td>9</td>
+      <td>0</td>
+      <td>9</td>
+      <td>0.00</td>
+      <td>100.00</td>
+      <td>0.7828</td>
+      <td>0.2944</td>
+      <td>0.4816</td>
+      <td>18.55</td>
+      <td>17.75</td>
+      <td>6.29</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>noise</td>
+      <td>1</td>
+      <td>9</td>
+      <td>7</td>
+      <td>2</td>
+      <td>77.78</td>
+      <td>22.22</td>
+      <td>0.7828</td>
+      <td>0.7432</td>
+      <td>0.0396</td>
+      <td>96.82</td>
+      <td>93.66</td>
+      <td>83.65</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>noise</td>
+      <td>2</td>
+      <td>9</td>
+      <td>2</td>
+      <td>7</td>
+      <td>22.22</td>
+      <td>77.78</td>
+      <td>0.7828</td>
+      <td>0.4116</td>
+      <td>0.5063</td>
+      <td>51.96</td>
+      <td>24.50</td>
+      <td>25.76</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>occlusion</td>
+      <td>1</td>
+      <td>9</td>
+      <td>7</td>
+      <td>2</td>
+      <td>77.78</td>
+      <td>22.22</td>
+      <td>0.7828</td>
+      <td>0.6644</td>
+      <td>0.1184</td>
+      <td>93.38</td>
+      <td>84.33</td>
+      <td>80.98</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>occlusion</td>
+      <td>2</td>
+      <td>9</td>
+      <td>5</td>
+      <td>4</td>
+      <td>55.56</td>
+      <td>44.44</td>
+      <td>0.7828</td>
+      <td>0.5597</td>
+      <td>0.2231</td>
+      <td>61.40</td>
+      <td>70.57</td>
+      <td>59.89</td>
+    </tr>
+  </tbody>
+</table>
+
+        <h2>Recommendations</h2>
+        <table border="1" class="dataframe report-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model_profile</th>
+      <th>priority</th>
+      <th>stress_type</th>
+      <th>finding</th>
+      <th>recommendation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Strong Model</td>
+      <td>Low</td>
+      <td>overall</td>
+      <td>The model stayed reasonably stable across the selected tests.</td>
+      <td>For stronger proof, test harder stress levels, more videos, and set expected objects per frame so weak models are penalized properly.</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>Medium</td>
+      <td>low_light</td>
+      <td>Average robustness under low_light is 44.83/100.</td>
+      <td>Collect dark-room and night-time examples, improve lighting, tune exposure, or use cameras with better low-light performance.</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>Medium</td>
+      <td>noise</td>
+      <td>Average robustness under noise is 54.71/100.</td>
+      <td>Collect noisy/low-light camera samples and add sensor-noise augmentation during training.</td>
+    </tr>
+    <tr>
+      <td>Medium Model</td>
+      <td>Low</td>
+      <td>occlusion</td>
+      <td>Average robustness under occlusion is 70.44/100.</td>
+      <td>Collect partially blocked object examples, add occlusion augmentation, and consider multiple camera angles.</td>
+    </tr>
+    <tr>
+      <td>Weak Model</td>
+      <td>High</td>
+      <td>baseline</td>
+      <td>Baseline coverage is only 0.00%. The model is missing objects even before stress is applied.</td>
+      <td>Improve the detector first: use a better model/custom training, collect more clean examples, check target class selection, and verify camera angle.</td>
+    </tr>
+    <tr>
+      <td>Weak Model</td>
+      <td>High</td>
+      <td>baseline_confidence</td>
+      <td>Average baseline confidence is low (0.00).</td>
+      <td>The model may not fit this video/class well. Try a stronger/custom model, lower camera distance, or improve image quality.</td>
+    </tr>
+    <tr>
+      <td>Weak Model</td>
+      <td>High</td>
+      <td>stress_testing</td>
+      <td>No stress comparison rows were available.</td>
+      <td>Check that baseline detections exist, select the correct target class, and use at least one stress condition.</td>
+    </tr>
+  </tbody>
+</table>
+        
+<div class="footer">FailScope CV — Computer Vision Reliability Stress Testing</div>
+</body>
+</html>

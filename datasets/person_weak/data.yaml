@@ -1,0 +1,6 @@
+path: F:/sohail/FailScope/failscope-cv-step1-baseline/datasets/person_weak
+train: images/train
+val: images/val
+
+names:
+  0: person

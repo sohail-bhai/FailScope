@@ -1,0 +1,8 @@
+model_profile,priority,stress_type,finding,recommendation
+Strong Model,Low,overall,The model stayed reasonably stable across the selected tests.,"For stronger proof, test harder stress levels, more videos, and set expected objects per frame so weak models are penalized properly."
+Medium Model,Medium,low_light,Average robustness under low_light is 44.83/100.,"Collect dark-room and night-time examples, improve lighting, tune exposure, or use cameras with better low-light performance."
+Medium Model,Medium,noise,Average robustness under noise is 54.71/100.,Collect noisy/low-light camera samples and add sensor-noise augmentation during training.
+Medium Model,Low,occlusion,Average robustness under occlusion is 70.44/100.,"Collect partially blocked object examples, add occlusion augmentation, and consider multiple camera angles."
+Weak Model,High,baseline,Baseline coverage is only 0.00%. The model is missing objects even before stress is applied.,"Improve the detector first: use a better model/custom training, collect more clean examples, check target class selection, and verify camera angle."
+Weak Model,High,baseline_confidence,Average baseline confidence is low (0.00).,"The model may not fit this video/class well. Try a stronger/custom model, lower camera distance, or improve image quality."
+Weak Model,High,stress_testing,No stress comparison rows were available.,"Check that baseline detections exist, select the correct target class, and use at least one stress condition."

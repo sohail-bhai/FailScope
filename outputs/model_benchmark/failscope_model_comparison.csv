@@ -1,0 +1,4 @@
+model_profile,model_path,video_name,final_score,label,baseline_quality_score,baseline_coverage_rate,baseline_detections,expected_total_objects,average_baseline_confidence,average_robustness_score,average_survival_rate,average_failure_rate,weakest_stress,strongest_stress,stress_cases_tested,failure_evidence_images,sampled_frames,frame_count,fps,width,height
+Strong Model,yolov8s.pt,WhatsApp Video 2026-06-24 at 20.42.05.mp4,91.26,Strong,94.62,100.0,21,20.0,0.8207,89.92,87.5,12.5,occlusion L2,camera_shake L1,8,14,20,407,30.0,478,850
+Medium Model,models/medium/medium_model.pt,WhatsApp Video 2026-06-24 at 20.42.05.mp4,75.67,Acceptable,77.08,75.0,15,20.0,0.8195,74.38,71.67,28.33,low_light L2,blur L1,8,18,20,407,30.0,478,850
+Weak Model,models/weak/weak_model.pt,WhatsApp Video 2026-06-24 at 20.42.05.mp4,0.0,No stress comparison,0.0,0.0,0,20.0,0.0,0.0,0.0,0.0,N/A,N/A,0,0,20,407,30.0,478,850

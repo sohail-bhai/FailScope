@@ -1,0 +1,35 @@
+FailScope CV Demo Report
+============================================================
+Generated: 2026-06-30 09:58:29
+
+Executive Summary
+------------------------------------------------------------
+FailScope tested 3 model profile(s) on the same video using the same stress conditions.
+Best model: Strong Model with score 91.26/100.
+Weakest model: Weak Model with score 0.00/100.
+
+Model Ranking
+------------------------------------------------------------
+1. Strong Model | Score: 91.26/100 | Baseline Coverage: 10000.00% | Failure Rate: 1250.00% | Risk: Low
+2. Medium Model | Score: 75.67/100 | Baseline Coverage: 7500.00% | Failure Rate: 2833.00% | Risk: Medium
+3. Weak Model | Score: 0.00/100 | Baseline Coverage: 0.00% | Failure Rate: 0.00% | Risk: Critical
+
+Deployment Decision
+------------------------------------------------------------
+Strong Model: Production-ready
+Medium Model: Acceptable with improvements
+Weak Model: Not deployment-ready
+
+Weakest Stress Per Model
+------------------------------------------------------------
+Medium Model: low_light L2 with robustness 6.07/100
+Strong Model: occlusion L2 with robustness 81.13/100
+
+Recommendations
+------------------------------------------------------------
+[Strong Model] Low - N/A: For stronger proof, test harder stress levels, more videos, and set expected objects per frame so weak models are penalized properly.
+[Medium Model] Medium - N/A: Collect dark-room and night-time examples, improve lighting, tune exposure, or use cameras with better low-light performance.
+[Medium Model] Low - N/A: Collect partially blocked object examples, add occlusion augmentation, and consider multiple camera angles.
+[Weak Model] High - N/A: Improve the detector first: use a better model/custom training, collect more clean examples, check target class selection, and verify camera angle.
+[Weak Model] High - N/A: The model may not fit this video/class well. Try a stronger/custom model, lower camera distance, or improve image quality.
+[Weak Model] High - N/A: Check that baseline detections exist, select the correct target class, and use at least one stress condition.

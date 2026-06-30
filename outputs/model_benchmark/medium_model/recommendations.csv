@@ -1,0 +1,3 @@
+model_profile,priority,stress_type,finding,recommendation
+Medium Model,Medium,low_light,Average robustness under low_light is 47.59/100.,"Collect dark-room and night-time examples, improve lighting, tune exposure, or use cameras with better low-light performance."
+Medium Model,Low,occlusion,Average robustness under occlusion is 70.53/100.,"Collect partially blocked object examples, add occlusion augmentation, and consider multiple camera angles."

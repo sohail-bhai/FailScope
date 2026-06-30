@@ -1,0 +1,1 @@
+model_profile,frame_number,stress_type,stress_level,class_id,class_name,baseline_confidence,stressed_confidence,confidence_drop,iou,status,failure_reason,baseline_x1,baseline_y1,baseline_x2,baseline_y2,stressed_x1,stressed_y1,stressed_x2,stressed_y2
